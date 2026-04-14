@@ -176,7 +176,7 @@ A página exibe:
 
 ---
 
-## 🧪 Testando a API
+## Testando a API
 
 Com o backend rodando, você pode testar pelo terminal:
 
