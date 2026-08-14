@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, LogIn } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 interface HeaderProps {
   onNavigate?: (section: string) => void;
@@ -14,6 +15,7 @@ const navItems = [
 
 const Header = ({ onNavigate }: HeaderProps) => {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const navigate = useNavigate();
 
   const handleNav = (section: string) => {
     setMobileOpen(false);
@@ -54,6 +56,15 @@ const Header = ({ onNavigate }: HeaderProps) => {
               </button>
             )
           )}
+
+          {/* Botão Login */}
+          <button
+            onClick={() => navigate("/login")}
+            className="flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/40 text-gold text-sm font-body hover:bg-gold hover:text-forest-deep transition-all"
+          >
+            <LogIn size={14} />
+            Entrar
+          </button>
         </nav>
 
         {/* Mobile toggle */}
@@ -89,6 +100,15 @@ const Header = ({ onNavigate }: HeaderProps) => {
               </button>
             )
           )}
+
+          {/* Botão Login mobile */}
+          <button
+            onClick={() => { setMobileOpen(false); navigate("/login"); }}
+            className="flex items-center gap-2 mt-3 px-4 py-2 rounded-full border border-gold/40 text-gold text-sm font-body hover:bg-gold hover:text-forest-deep transition-all"
+          >
+            <LogIn size={14} />
+            Entrar
+          </button>
         </nav>
       )}
     </header>

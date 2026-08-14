@@ -176,7 +176,7 @@ A página exibe:
 
 ---
 
-## Testando a API
+## 🧪 Testando a API
 
 Com o backend rodando, você pode testar pelo terminal:
 
@@ -227,4 +227,3 @@ docker-compose down -v
 ## Licença
 
 Este projeto foi desenvolvido para fins acadêmicos.
-
